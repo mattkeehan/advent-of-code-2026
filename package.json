@@ -1,0 +1,11 @@
+{
+  "name": "advent2026",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "day1-example": "node --experimental-import-text day1/index.js example.txt",
+    "day1": "node --experimental-import-text day1/index.js input.txt"
+  }
+}
