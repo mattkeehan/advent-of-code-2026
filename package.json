@@ -12,6 +12,7 @@
     "day2-part2": "node --experimental-import-text day2/part2.js input.txt",
     "day3-example": "node --experimental-import-text day3/part1.js example.txt",
     "day3": "node --experimental-import-text day3/part1.js input.txt",
-    "day3-part2": "node --experimental-import-text day3/part2.js input.txt"
+    "day3-part2": "node --experimental-import-text day3/part2.js input.txt",
+    "day4": "node --experimental-import-text day4/part1.js input.txt"
   }
 }
