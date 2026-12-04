@@ -1,7 +1,8 @@
 const file = process.argv[2];
 
 const { default: input } = await import(new URL(file, import.meta.url), { with: { type: 'text' } });
-const grid = input.trimEnd().split(/\r?\n/);
+// const grid = input.trimEnd().split(/\r?\n/); // part 1
+const grid = [input.replace(/\s/g, '')]; // part 2 - a single string
 
 const total = grid.reduce((total, barcode) => {
     // try every possible pattern length, starting with the shortest
@@ -35,4 +36,7 @@ const total = grid.reduce((total, barcode) => {
   }
 }, 0);
 
-console.log(total);//8132
+console.log(total);
+
+//part 1 - 8132
+//part 2 - 1642
