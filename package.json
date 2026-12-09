@@ -18,6 +18,9 @@
     "day5-part2": "node --experimental-import-text day5/part2.ts input.txt",
     "day6": "node --experimental-import-text day6/part1.ts input.txt",
     "day6-part2": "node --experimental-import-text day6/part2.ts input.txt",
-    "day7": "node --experimental-import-text day7/part1.ts input.txt"
+    "day7": "node --experimental-import-text day7/part1.ts input.txt",
+    "day8": "node --experimental-import-text day8/part1.ts input.txt",
+    "day9-example": "node --experimental-import-text day9/part1.ts example.txt",
+    "day9": "node --experimental-import-text day9/part1.ts input.txt"
   }
 }
